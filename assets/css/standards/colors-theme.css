@@ -1,0 +1,40 @@
+/*=============== VARIABLES CSS ===============*/
+:root {
+  /*========== Colors ==========*/
+  --first-color: #103840;
+  --first-color-rgb: 72, 70, 103;
+  --second-color: #B8F888;
+  --second-color-rgb: 0, 212, 126;
+
+  --text-color: #FFFFFF;
+  --text-muted-color: #999999;
+  --border-color: rgba(255, 255, 255, 0.085);
+  --background-color: #000000;
+  --background-color-rgb: 55, 55, 55;
+
+  --link-color: #015ec2;
+  --link-hover-color: #014b9b;
+  /*========== Colors ==========*/
+  --biggest-font-size: 2rem;
+  --h1-font-size: 1.5rem;
+  --h2-font-size: 1.25rem;
+  --h3-font-size: 1rem;
+  --normal-font-size: 0.938rem;
+  --small-font-size: 0.813rem;
+  --small-font-size: 0.75rem;
+  --border-rounded: 0.25rem;
+  --header-height: 2rem;
+  --z-fixed: 100;
+}
+
+.blue__gradient {
+  background: linear-gradient(to right, #00B9FF 0%, #2253c3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.purple__gradient {
+  background: linear-gradient(to right, #dd0093 0%, #3f22c3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

@@ -1,0 +1,103 @@
+/*=============== FOOTER ===============*/
+.footer {
+  margin-right: 1rem !important;
+  margin-left: 1rem !important;
+  margin-top: 4rem;
+  /* background-color: rgba(var(--background-color-rgb), 0.75); */
+}
+
+.footer .footer_container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 3rem;
+  align-items: center;
+  padding-block: 2rem;
+}
+
+.footer .footer_container .footer_logo {
+  display: flex;
+  align-items: center;
+  column-gap: 0.25rem;
+  transition: color 0.3s;
+  margin-bottom: 2rem;
+}
+
+.footer .footer_container .footer_logo img {
+  width: 100%;
+  max-width: 400px;
+  height: 150px;
+}
+
+.footer .footer_copy {
+  display: block;
+  text-align: center;
+  font-size: var(--small-font-size);
+}
+
+/*=============== SCROLL UP ===============*/
+.scroll_up {
+  position: fixed;
+  right: 1rem;
+  bottom: -50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.37);
+  display: inline-flex;
+  padding: 6px;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--text-color);
+  z-index: 100;
+  transition: bottom 0.4s, transform 0.4s, background-color 0.4s;
+  border-radius: var(--border-radius);
+  -webkit-border-radius: var(--border-radius);
+  -moz-border-radius: var(--border-radius);
+  -ms-border-radius: var(--border-radius);
+  -o-border-radius: var(--border-radius);
+  -webkit-transition: bottom 0.4s, transform 0.4s, background-color 0.4s;
+  -moz-transition: bottom 0.4s, transform 0.4s, background-color 0.4s;
+  -ms-transition: bottom 0.4s, transform 0.4s, background-color 0.4s;
+  -o-transition: bottom 0.4s, transform 0.4s, background-color 0.4s;
+}
+
+.scroll_up:hover {
+  transform: translateY(-0.5rem);
+  -webkit-transform: translateY(-0.5rem);
+  -moz-transform: translateY(-0.5rem);
+  -ms-transform: translateY(-0.5rem);
+  -o-transform: translateY(-0.5rem);
+}
+
+/* Show Scroll Up */
+.scroll_up.show-scroll {
+  bottom: 6rem;
+}
+
+/*=============== BREAKPOINTS ===============*/
+/* For small devices */
+/* For small devices */
+/* For medium devices */
+@media screen and (min-width: 576px) {
+  .footer_container {
+    padding-block: 4rem 6rem;
+  }
+}
+
+/* For large devices */
+@media screen and (min-width: 1150px) {
+  .footer_container {
+    padding-block: 6rem 3rem;
+  }
+
+  .footer .footer_logo {
+    font-size: var(--h2-font-size);
+    margin-bottom: 1.5rem;
+  }
+
+  .scroll_up {
+    right: 3rem;
+  }
+
+  .show-scroll {
+    bottom: 3rem;
+  }
+}

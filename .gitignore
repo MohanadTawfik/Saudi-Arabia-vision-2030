@@ -1,0 +1,10 @@
+# Editors and operating systems
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+
+# Logs
+*.log
