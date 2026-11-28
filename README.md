@@ -1,38 +1,38 @@
-# رؤية السعودية 2030
+# Saudi Arabia Vision 2030
 
-موقع تعريفي باللغة العربية لمشاريع رؤية السعودية 2030، مبني باستخدام HTML وCSS وJavaScript دون أي أدوات بناء.
+An Arabic-language informational website about Saudi Arabia Vision 2030 projects, built with HTML, CSS, and JavaScript without any build tools.
 
-## الصفحات
+## Pages
 
-- `index.html`: الصفحة الرئيسية.
-- `neom.html`: مشروع نيوم.
-- `darayia.html`: مشروع بوابة الدرعية.
-- `red_sea.html`: مشروع البحر الأحمر.
-- `roshen.html`: مشروع روشن.
-- `masar.html`: مشروع مسار.
+- `index.html`: The home page.
+- `neom.html`: NEOM project.
+- `darayia.html`: Diriyah Gate project.
+- `red_sea.html`: Red Sea project.
+- `roshen.html`: ROSHN project.
+- `masar.html`: Masar project.
 
-## التشغيل محليًا
+## Run Locally
 
-افتح `index.html` مباشرة في المتصفح، أو شغّل خادمًا بسيطًا:
+Open `index.html` directly in the browser, or run a simple server:
 
 ```powershell
 python -m http.server 5500
 ```
 
-ثم افتح:
+Then open:
 
 ```text
 http://localhost:5500
 ```
 
-## النشر على GitHub Pages
+## Publish on GitHub Pages
 
-1. ارفع المشروع إلى مستودع GitHub.
-2. ادخل إلى `Settings` ثم `Pages`.
-3. اختر الفرع `main` والمجلد الجذر `/ (root)`.
-4. احفظ الإعدادات، ثم افتح رابط الموقع الذي يظهره GitHub Pages.
+1. Upload the project to a GitHub repository.
+2. Open `Settings`, then `Pages`.
+3. Select the `main` branch and the root folder (`/ (root)`).
+4. Save the settings, then open the website URL shown by GitHub Pages.
 
-## المكتبات الخارجية
+## External Libraries
 
-- Font Awesome 6.4.0 عبر CDN.
-- ScrollReveal 4.0.9 عبر CDN.
+- Font Awesome 6.4.0 via CDN.
+- ScrollReveal 4.0.9 via CDN.
